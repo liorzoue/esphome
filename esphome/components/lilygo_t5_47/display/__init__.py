@@ -39,7 +39,7 @@ async def to_code(config):
         cg.add(var.set_writer(lambda_))
 
     cg.add_library(
-        "https://github.com/liorzoue/platformio-epdiy-monochrome.git#idf6-2", None
+        "https://github.com/liorzoue/platformio-epdiy-monochrome.git#idf6-3", None
     )
 
     cg.add_build_flag("-DCONFIG_EPD_DISPLAY_TYPE_ED047TC1")
